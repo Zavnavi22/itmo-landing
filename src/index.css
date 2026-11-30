@@ -1,9 +1,6 @@
 @import "tailwindcss";
 
-@theme {
-  --font-mono: Consolas, "Liberation Mono", Menlo, monospace;
-}
-
 body {
   background-color: #EDE6D5;
+  font-family: "Playfair Display SC", serif;
 }
